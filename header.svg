@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="245" viewBox="0 0 1000 245" role="img" aria-labelledby="title desc">
+<title id="title">Julia Mello</title><desc id="desc">Software Developer · Backend, Full Stack &amp; Cloud</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0" stop-color="#141A35"/>
+    <stop offset="1" stop-color="#342769"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#B7A8FF"/><stop offset="1" stop-color="#62D7D8"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".045" stroke-width="1"/></pattern>
+</defs>
+<rect width="1000" height="245" rx="22" fill="url(#bg)"/>
+<rect width="1000" height="245" rx="22" fill="url(#grid)"/>
+<rect x="64" y="48" width="48" height="4" rx="2" fill="url(#accent)"/>
+<text x="64" y="86" font-family="Arial, sans-serif" font-size="16" letter-spacing="3" font-weight="bold" fill="#C9C1FF">SOFTWARE DEVELOPER</text>
+<text x="60" y="145" font-family="Arial, sans-serif" font-size="58" font-weight="bold" fill="#FFFFFF">Julia Mello</text>
+<text x="65" y="185" font-family="Arial, sans-serif" font-size="22" fill="#C8CBE5">Backend · Full Stack · Cloud · Architecture</text>
+<g fill="none" stroke="#B7A8FF" stroke-width="1.7" opacity=".8">
+  <path d="M727 59L835 84L905 44M727 59L745 153L835 84L894 164L745 153L817 210L894 164L905 44"/>
+  <path d="M835 84L817 210" stroke-dasharray="4 5" opacity=".6"/>
+</g>
+<g stroke="#332769" stroke-width="5">
+  <circle cx="727" cy="59" r="12" fill="#B7A8FF"/>
+  <circle cx="835" cy="84" r="16" fill="#62D7D8"/>
+  <circle cx="905" cy="44" r="10" fill="#B7A8FF"/>
+  <circle cx="745" cy="153" r="11" fill="#62D7D8"/>
+  <circle cx="894" cy="164" r="13" fill="#B7A8FF"/>
+  <circle cx="817" cy="210" r="7" fill="#62D7D8"/>
+</g>
+</svg>
